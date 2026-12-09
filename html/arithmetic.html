@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>arithmetic Calculator</title>
+    <style>
+        h1{
+            color:rgb(225, 205, 205);
+            font-family:lucida calligraphy;
+        }
+        .calculator{
+            width:500px;
+            margin:100px auto;
+            padding:20px;
+            background-color:rgb(36, 36, 122);
+            border:10px auto;
+            border-radius:2px;
+        }
+    </style>
+</head>
+<body>
+    <center>
+        <div class="calculator">
+    <h1><u>Arithmetic Calculator</h1></u>
+    <input type="number"id="num1"placeholder="Enter 1st number"><br><br>
+    <input type="number"id="num2"placeholder="Enter 2nd number"><br><br>
+    <button onclick="addnumber()">Add</button>
+    <button onclick="subnumber()">Subtract</button>
+    <button onclick="multinumber()">Multiply</button>
+    <button onclick="divnumber()">Divide</button>
+    <h2 id="result"></h2>
+    <script>
+        function addnumber(){
+            let a=Number(document.getElementById("num1").value);
+            let b=Number(document.getElementById("num2").value);
+            let sum=a+b;
+            document.getElementById("result").innerHTML="Result="+sum;
+        }
+        function subnumber(){
+            let a=Number(document.getElementById("num1").value);
+            let b=Number(document.getElementById("num2").value);
+            let sub=a-b;
+            document.getElementById("result").innerHTML="Result="+sub;
+        }
+        function multinumber(){
+            let a=Number(document.getElementById("num1").value);
+            let b=Number(document.getElementById("num2").value);
+            let multi=a*b;
+            document.getElementById("result").innerHTML="Result="+multi;
+        }
+        function divnumber(){
+            let a=Number(document.getElementById("num1").value);
+            let b=Number(document.getElementById("num2").value);
+            let div=a/b;
+            document.getElementById("result").innerHTML="Result="+div;
+        }
+    </script>
+     </center>
+    </div>
+</body>
+</html>
